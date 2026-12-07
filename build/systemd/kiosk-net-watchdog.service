@@ -1,5 +1,5 @@
 [Unit]
-Description=Kiosk network watchdog (restarts NetworkManager on prolonged outage)
+Description=Kiosk network watchdog (NetworkManager restart, then link/driver reset, then reboot on a prolonged outage)
 After=network.target
 
 [Service]
